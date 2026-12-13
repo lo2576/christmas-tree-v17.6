@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#111a31"/>
+      <stop offset="1" stop-color="#18383a"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#f5d78e" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#f5d78e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pine" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#407b59"/>
+      <stop offset="1" stop-color="#0b3028"/>
+    </linearGradient>
+    <filter id="soft">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="630" fill="url(#sky)"/>
+  <circle cx="850" cy="315" r="290" fill="url(#glow)"/>
+  <g fill="#fff7da" opacity=".8">
+    <circle cx="91" cy="96" r="2"/><circle cx="258" cy="166" r="2"/>
+    <circle cx="414" cy="78" r="2"/><circle cx="620" cy="149" r="2"/>
+    <circle cx="1044" cy="100" r="2"/><circle cx="1110" cy="270" r="2"/>
+    <circle cx="103" cy="420" r="2"/><circle cx="510" cy="498" r="2"/>
+  </g>
+  <g font-family="'Segoe UI','Microsoft YaHei',sans-serif">
+    <text x="100" y="215" fill="#f5d78e" font-size="25" letter-spacing="8">A LITTLE CHRISTMAS MAGIC</text>
+    <text x="96" y="312" fill="#f7f3e8" font-size="66" font-weight="400">冬日来信</text>
+    <text x="100" y="374" fill="#c1c9d6" font-size="26">点亮一棵圣诞树，收下一句冬日祝福。</text>
+    <text x="100" y="535" fill="#aeb8c7" font-size="18" letter-spacing="4">愿你平安，愿你快乐。</text>
+  </g>
+  <g transform="translate(860 60)">
+    <circle cx="0" cy="288" r="245" fill="#83d8c6" opacity=".08" filter="url(#soft)"/>
+    <path d="M0 5 18 42 57 47 29 73 36 112 0 93-36 112-29 73-57 47-18 42Z" fill="#ffe49a"/>
+    <path d="M0 92-105 255h210L0 92Zm0 92-145 190h290L0 184Zm0 104-185 222h370L0 288Z" fill="url(#pine)"/>
+    <path d="M-21 485h42v72h-42z" fill="#80573c"/>
+    <g fill="#f3d37e">
+      <circle cx="-24" cy="226" r="10"/><circle cx="34" cy="251" r="9"/>
+      <circle cx="-66" cy="327" r="10"/><circle cx="66" cy="361" r="11"/>
+      <circle cx="-112" cy="437" r="10"/><circle cx="12" cy="425" r="10"/>
+      <circle cx="117" cy="455" r="9"/>
+    </g>
+    <g fill="#d96c70">
+      <circle cx="15" cy="202" r="9"/><circle cx="-38" cy="365" r="10"/>
+      <circle cx="50" cy="467" r="11"/>
+    </g>
+    <ellipse cx="0" cy="557" rx="194" ry="25" fill="#dcecf2" opacity=".18"/>
+  </g>
+</svg>
